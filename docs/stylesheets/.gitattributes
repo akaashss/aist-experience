@@ -1,0 +1,12 @@
+# Default text-file handling
+* text=auto
+
+# Enforce LF line endings
+*.css text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.toml text eol=lf

@@ -62,3 +62,17 @@
   --md-accent-bg-color: #fff;
   --md-accent-bg-color--light: #fff;
 }
+
+@media screen and (min-width: 60em) {
+  .md-header__inner {
+    position: relative;
+  }
+
+  .md-header__option[data-md-component="palette"] {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 0 !important;
+  }
+}
